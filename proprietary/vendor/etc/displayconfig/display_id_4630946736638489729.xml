@@ -37,7 +37,7 @@
         <thermalStatusLimit>critical</thermalStatusLimit>
         <!-- Low power mode limitation for HBM -->
         <allowInLowPowerMode>true</allowInLowPowerMode>
-        <minimumHdrPercentOfScreen>0</minimumHdrPercentOfScreen>
+        <minimumHdrPercentOfScreen>0.5</minimumHdrPercentOfScreen>
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.0</sdrNits>
